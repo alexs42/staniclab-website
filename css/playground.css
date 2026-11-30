@@ -1,0 +1,182 @@
+/*
+ * Digital Playground: shared warning overlay and banner.
+ *
+ * Loaded by playground.html (landing page) and by every page served under
+ * /playground/ (explainers, calculators). Deliberately standalone: the explainer
+ * pages do not load main.css, so nothing here may depend on the site's theme
+ * variables. Class prefix "pg-" avoids collisions with explainer stylesheets.
+ */
+
+:root {
+  --pg-red: #B91C1C;
+  --pg-red-bright: #EF4444;
+  --pg-red-dark: #7F1D1D;
+  --pg-red-pale: #FEE2E2;
+  --pg-text: #FFF7F7;
+  --pg-font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --pg-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* ── Full-screen warning overlay ─────────────────────────────── */
+.pg-warning {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: var(--pg-red);
+  color: var(--pg-text);
+  font-family: var(--pg-font);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  animation: pg-flash 1.6s ease-out 1;
+}
+
+@keyframes pg-flash {
+  0%   { background: var(--pg-red-bright); }
+  25%  { background: var(--pg-red-dark); }
+  50%  { background: var(--pg-red-bright); }
+  100% { background: var(--pg-red); }
+}
+
+.pg-warning__box {
+  width: 100%;
+  max-width: 60rem;
+  margin: auto;
+  text-align: center;
+}
+
+.pg-warning__icon {
+  display: block;
+  width: clamp(88px, 14vw, 160px);
+  height: auto;
+  margin: 0 auto 1.25rem;
+}
+
+.pg-warning__title {
+  margin: 0 0 1.25rem;
+  font-size: clamp(2rem, 6vw, 4.25rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.pg-warning__lead {
+  max-width: 50rem;
+  margin: 0 auto 1rem;
+  font-size: clamp(1.15rem, 2.4vw, 1.6rem);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.pg-warning__text {
+  max-width: 48rem;
+  margin: 0 auto 1rem;
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  line-height: 1.55;
+  opacity: 0.95;
+}
+
+.pg-warning a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pg-warning__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.75rem;
+}
+
+.pg-warning__button {
+  font: inherit;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  font-weight: 700;
+  padding: 0.9em 1.8em;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--pg-red-dark);
+  cursor: pointer;
+}
+
+.pg-warning__button:hover { background: var(--pg-red-pale); }
+
+.pg-warning__button:focus-visible,
+.pg-warning a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+.pg-warning__back { font-size: 1rem; }
+
+.pg-warning__meta {
+  margin-top: 1.5rem;
+  font-family: var(--pg-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+/* Scroll lock while the overlay is open */
+html.pg-locked,
+html.pg-locked body { overflow: hidden; }
+
+/* ── Persistent banner on explainer pages ────────────────────── */
+.pg-banner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1rem;
+  background: var(--pg-red);
+  color: var(--pg-text);
+  font-family: var(--pg-font);
+  font-size: 0.92rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.pg-banner strong {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.pg-banner a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.pg-banner a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.pg-banner__icon {
+  width: 1.1em;
+  height: 1.1em;
+  margin-right: 0.3em;
+  vertical-align: -0.15em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pg-warning { animation: none; }
+}
+
+@media (max-width: 600px) {
+  .pg-warning { padding: 1rem; }
+  .pg-warning__actions { flex-direction: column; }
+}

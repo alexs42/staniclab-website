@@ -1,0 +1,242 @@
+{
+  "source": "revision-v8",
+  "syncedAt": "2026-10-16T15:47:43.235Z",
+  "files": {
+    "anatomy-anchors.json": {
+      "bytes": 767,
+      "sha256": "f8348a36791b792b1f73c84230a5f22492686d909f2e082bc593c6991c7e3ea5"
+    },
+    "app.js": {
+      "bytes": 14576,
+      "sha256": "633692588f0fba6b7e61ae3616c7b5c411dad7087e51922304caba0fba8ce31b"
+    },
+    "calculator-init.js": {
+      "bytes": 127,
+      "sha256": "590cf65434a30ec6850493fb907aa01c40e050af4a08d5b125893317a3097c5c"
+    },
+    "calculator.css": {
+      "bytes": 9837,
+      "sha256": "47cb5ff4251ae38ad546ab7a18905665b0ea21aa56959966e4c7d4b8ecf9bcde"
+    },
+    "calculator.html": {
+      "bytes": 1662,
+      "sha256": "cea8f2fa9c7c0285d38914416d56446314a3990b0e8deb46a7740ae7004d2ea7"
+    },
+    "document.css": {
+      "bytes": 967,
+      "sha256": "7bb22cbfc27cb485ce228a63bddc8b05c7b2985943da03dd560b14ddc19e3a3a"
+    },
+    "entrant-anchors.json": {
+      "bytes": 12944,
+      "sha256": "bec7fbeec375826dab242070c78ed46cdd22f803c613475886f735c4b30bf9fb"
+    },
+    "figures/transwell-assay.svg": {
+      "bytes": 1824,
+      "sha256": "dfa30722ce26c3963d473589728dcf06392f20344ce2f5606e84d6edb58403b4"
+    },
+    "figures/vazquez2024-figure2.webp": {
+      "bytes": 176412,
+      "sha256": "eb9aab0b9685a5c6a0378e5240553070a1ce87537351ac5f55f43a62b9cef2df"
+    },
+    "figures/vazquez2024-figure3.webp": {
+      "bytes": 328092,
+      "sha256": "63da2401c979c63beafbbc4cf8b82251aa8b51d53880d7f799fe5ca6089dcdcd"
+    },
+    "figures/vazquez2024-figure4.webp": {
+      "bytes": 881428,
+      "sha256": "17649d6b6ddfa553d6d4a58f4e1146d58310290b53bb9d847cb70c91bc60ac92"
+    },
+    "index.html": {
+      "bytes": 3851,
+      "sha256": "ec8c3c0ab6e4a3080cba87e469efb7494dbb97bcbdfeffe35f557d7e6f20ae67"
+    },
+    "interaction-anchors.json": {
+      "bytes": 33027,
+      "sha256": "143df2b6f49fc42b9561a106a2b14908ffdddd8a2ba325f61ed9045b9e4476a9"
+    },
+    "lesson-data.js": {
+      "bytes": 27537,
+      "sha256": "0320039c79869c0a75918c7c26d8ed479b493b2667223adc835715988a511fac"
+    },
+    "media.css": {
+      "bytes": 10046,
+      "sha256": "82e789339e74f30c133a1f9a365c0d9c23d86da948061a204e94a79b51ae8510"
+    },
+    "media/v5/anatomy-attachment.png": {
+      "bytes": 1039872,
+      "sha256": "e7cfb3c1411cb14b3f01b1c93655215772e45bc1eb59f583cc517e80ddc8401a"
+    },
+    "media/v5/anatomy-overview.png": {
+      "bytes": 538518,
+      "sha256": "4eee7ed9e76df16049177c8c36f924bb9e83ba2293622d593b9f9110e34f218e"
+    },
+    "media/v5/lesson/apoptosis.jpg": {
+      "bytes": 48142,
+      "sha256": "7b0653e0b374d5189a0c7953004cae7360b7a86fb6645f00b4bd55f5005c9d15"
+    },
+    "media/v5/lesson/apoptosis.mp4": {
+      "bytes": 2961231,
+      "sha256": "f1d414d27fa0e75f83e8ca3cbc8bc8b89b6e8842146bcd913f2f80de11af5ff9"
+    },
+    "media/v5/lesson/cell-portrait.jpg": {
+      "bytes": 114361,
+      "sha256": "750c76ca639d0695b2baa929cfd5392e34caa2ddacc479a45835365c98af3f0b"
+    },
+    "media/v5/lesson/collection-single-cell.jpg": {
+      "bytes": 76160,
+      "sha256": "6e9db466489a5dd892c50fab0e77a3b84033719f7357873db6fc7bbd3afb7cda"
+    },
+    "media/v5/lesson/collection-suspension.jpg": {
+      "bytes": 132999,
+      "sha256": "717da756ca83814fa6d27df6bb8d5e3872cab98331247d5905505f38135d6a8a"
+    },
+    "media/v5/lesson/crossing.jpg": {
+      "bytes": 84439,
+      "sha256": "6187595e4442a5a1c25667235c6bef8c1e5f87d85cfabc1efc74d7fc3c05dda9"
+    },
+    "media/v5/lesson/crossing.mp4": {
+      "bytes": 4123188,
+      "sha256": "ef12334eaad9fb8d1b5edaf07a783ebf86311213f546857b1565994b730aa9d5"
+    },
+    "media/v5/lesson/differentiation.jpg": {
+      "bytes": 62231,
+      "sha256": "8b862d346a723e75823636311c83d3b42b24110b8ce0bcea7ec479bdc5718b5a"
+    },
+    "media/v5/lesson/differentiation.mp4": {
+      "bytes": 3188249,
+      "sha256": "23e6f14b4d3100b344f271afb6c1f65b5fd86a13e88d929b75843d699feb23ae"
+    },
+    "media/v5/lesson/interaction.jpg": {
+      "bytes": 67260,
+      "sha256": "23ad4f8f01d5a1dfb216bb81bbc3b20ec155fb0eee93589546a866ea19dbd7f9"
+    },
+    "media/v5/lesson/interaction.mp4": {
+      "bytes": 4205479,
+      "sha256": "5c04b57d94bd2e4423e7ea441500ffb79b1bf900d29520b711a1ca00a9648a51"
+    },
+    "media/v5/lesson/manifest.json": {
+      "bytes": 3026,
+      "sha256": "e4330363b1940ff1cfc56f9ae0cadd6316c0aeaa880652e1c2ccfbb584bd18f1"
+    },
+    "media/v5/lesson/proliferation.jpg": {
+      "bytes": 53136,
+      "sha256": "1505e9ec5bfc9e1767f6fa8e3e684c898085663dfdbc0d514a6139d11b223918"
+    },
+    "media/v5/lesson/proliferation.mp4": {
+      "bytes": 3505238,
+      "sha256": "3af083b7f4660611df883c275aeec838134abb291a50972397a31bc62dda7c33"
+    },
+    "media/v5/lesson/sivs-exchange.jpg": {
+      "bytes": 153551,
+      "sha256": "3d6502474e0c618594f71afa355787edd705efdd3c05c07940fe568860e332da"
+    },
+    "media/v5/lesson/sivs-exchange.mp4": {
+      "bytes": 1772100,
+      "sha256": "c162358670bcf1f4ed1f74421677084db852e2ce4e35a659b0f9ed98a95e7f42"
+    },
+    "media/v5/lesson/sivs-final.jpg": {
+      "bytes": 150402,
+      "sha256": "b8ba841a5a6b5a86c9fbbb542cb280d88c3a7a1f6b8871e0c3e5ea787f3e1ae6"
+    },
+    "media/v5/lesson/sivs-first.jpg": {
+      "bytes": 148219,
+      "sha256": "669cd8fc1210b03271e88de0899fa18984c44cac971d037c7f0a41285cfdfc7d"
+    },
+    "media/v5/lesson/sivs-first.mp4": {
+      "bytes": 512108,
+      "sha256": "1f64ca9ecc8c6377d9cdca620fe7621c76b75aced2d9bfbce82a1a14dbdafcaa"
+    },
+    "media/v5/lesson/sivs-initial.jpg": {
+      "bytes": 141119,
+      "sha256": "78bfeb40bb441e62e122ce3cf014eb3186b0f0582c6e798a4131d78d51be0810"
+    },
+    "media/v5/lesson/sivs-second.mp4": {
+      "bytes": 550084,
+      "sha256": "1f63f59492624761bb2913b4eacade78042b768a2af3f2f8f3ac5d919be5dab4"
+    },
+    "media/v5/lesson/structure-cxcr4.jpg": {
+      "bytes": 94824,
+      "sha256": "9a1039bea3a9091457335f119ae49846870fb6864d15706f844ed68f7981cc31"
+    },
+    "media/v5/lesson/structure-kir.jpg": {
+      "bytes": 79781,
+      "sha256": "56df49f50fbfa383d518627fdaf5c929e8137a1e53264a05d3aa30b05aaca705"
+    },
+    "media/v5/lesson/structure-nkp46.jpg": {
+      "bytes": 74690,
+      "sha256": "9aa7456779704d8bfd94c4efbc1c7c722413e3e5cf701240d17a07e5408c2bf6"
+    },
+    "media/v8/lesson/injection-a.jpg": {
+      "bytes": 56688,
+      "sha256": "aa5c158736ae1f8192b58166fdf76513dbf90a7559b6a9cede2ad2ff7138cfa7"
+    },
+    "media/v8/lesson/injection-b.jpg": {
+      "bytes": 60381,
+      "sha256": "7be1ec9cb7eff6f98a80c27952d75ab8fba27ce61cd37e9dbff777892701d60c"
+    },
+    "media/v8/lesson/sivs-first.mp4": {
+      "bytes": 1133061,
+      "sha256": "22d5578c761c2afc74307d4a8ab058a9db908a9d528589056511adb26afb692e"
+    },
+    "media/v8/lesson/sivs-second.mp4": {
+      "bytes": 1186631,
+      "sha256": "244e8541a505d70066fe8d7a75630bc684eaf84a63a38740a88592e64e5c671b"
+    },
+    "model-engine.js": {
+      "bytes": 5974,
+      "sha256": "7efe83da9448fc9d40bbd29d400c73324304a2eccd6126b26868b4f3dc7ff82b"
+    },
+    "model-topology.dot": {
+      "bytes": 1677,
+      "sha256": "b87e533376ea1f5dd8087ab1329998a92dcc06c32f2f16f7f892b686cf4b51a6"
+    },
+    "model-topology.svg": {
+      "bytes": 11993,
+      "sha256": "7fd985340076d87758a5887562e3773520e9e3d31795b04956c8d9f533c3b467"
+    },
+    "model.js": {
+      "bytes": 17516,
+      "sha256": "ad9d75bdc682ea7b90cb5e2e7e578a985fb4181963d670ef4f68d1785d72d0e4"
+    },
+    "parameter-labels.js": {
+      "bytes": 1300,
+      "sha256": "b756d0abf572f4317d7000ecc4aec78093387cf1ac4c2b89c88d0a89d7bec4b7"
+    },
+    "player.js": {
+      "bytes": 6586,
+      "sha256": "dbddefb0f4ba71559029aaa5ff70d8435998229f0e4f252e841d5b3c61c01c54"
+    },
+    "provenance.json": {
+      "bytes": 225,
+      "sha256": "5dd42be6077ddadc9469068a307d3e355bdf83b7fca7bb01a85fa89d8accbcb9"
+    },
+    "sivs-enhancements.js": {
+      "bytes": 5419,
+      "sha256": "3340d5164df98f6e194d3287dbf2f1483f6e9860d9f76513e837b6581a3fdbc4"
+    },
+    "sivs.js": {
+      "bytes": 15283,
+      "sha256": "7c02c5d20b6afe3449f15e0feb84b5977205c8baa25501870048cac14e405e98"
+    },
+    "solver.js": {
+      "bytes": 11370,
+      "sha256": "a4cf064f774d18dc93bf98e19ef821e958af55e0e8e9db7f3c051cd711078a17"
+    },
+    "sources.html": {
+      "bytes": 6206,
+      "sha256": "baa4beea53c254965f4891a87f92a844c112044c898e022c66514221a0625ce8"
+    },
+    "style.css": {
+      "bytes": 10868,
+      "sha256": "688072629f89dc05fe42437758417a7e0884722b5bac8da8b0a03ba9ddb66f89"
+    },
+    "text.html": {
+      "bytes": 9948,
+      "sha256": "e70a5a17b24f6eb62dd2fbfe8341acae1b0b69d060aaacdf9bf50d0d6297b7a7"
+    },
+    "views.js": {
+      "bytes": 1108,
+      "sha256": "4d908c56080f84373f840c63d651690f2c932e216032e76c9d6b54674b3a8169"
+    }
+  }
+}

@@ -25,6 +25,57 @@ const LAB_DATA = {
       "note": "Inquiries and meeting requests for Dr. Stanic-Kostic and the lab are coordinated by Ally Torres, Medical Program Assistant."
     }
   },
+  "playground": {
+    "intro": "The Digital Playground is an experimental space for LLM-generated explainers, interactive calculators, animations and education content. These projects have had minimal or no human review and may contain errors. Feedback on accuracy, suggestions for improvement and ideas for new projects are encouraged and welcome.",
+    "feedback": "We welcome and accept corrections of scientific or factual errors, suggestions for improvement and proposals for new projects. Use either route below to share feedback with us.",
+    "items": [
+      {
+        "id": "dnk-trafficking",
+        "title": "Decidual NK cells: traffic, function and renewal",
+        "kind": "Paper explainer",
+        "summary": "An illustrated companion to Vazquez, Mohamed et al. (2024), Frontiers in Immunology 14:1332943, covering human placental anatomy, decidual natural killer (dNK) cell recognition via KIR2DS1 and HLA-C2, and population balance through recruitment, division, phenotype change and death. It walks through the mouse serial intravascular staining (SIVS) experiment and published findings using original figure panels (CC BY 4.0). A separate seven-state population calculator uses constructed scenarios, not scenarios fitted to the experiments.",
+        "audience": "Scientists, physician-scientists and graduate trainees",
+        "href": "playground/dnk-trafficking/index.html",
+        "links": [
+          {
+            "label": "Population calculator",
+            "href": "playground/dnk-trafficking/calculator.html"
+          },
+          {
+            "label": "Sources and methods",
+            "href": "playground/dnk-trafficking/sources.html"
+          }
+        ],
+        "paper": {
+          "pmid": "38268922",
+          "doi": "10.3389/fimmu.2023.1332943",
+          "citation": "Vazquez J, Mohamed MA, et al. Front Immunol. 2024;14:1332943"
+        },
+        "provenance": "Written and built by LLM agents (Claude and Codex) with Blender-rendered animations; revision 8, September 15, 2026",
+        "review": "Minimal human review",
+        "status": "experimental",
+        "updated": "2026-09-15"
+      },
+      {
+        "id": "experimental-website",
+        "title": "Experimental Stanic Lab Website",
+        "kind": "Animated lab film",
+        "summary": "A self-playing animated film about the lab, about four minutes long. Viewers can move scene by scene with the arrow keys, pause with the space bar, or leave at any time with the × button. It introduces the people, the five research themes and the collaborators as one connected map, places every publication of the lab on a timeline, and presents eleven findings from papers published since 2019, each with an animated schematic, the citation and the lab authors. It ends on an interactive map. People, themes, collaborators and publications are read from the same records as the rest of this website. The list of themes each person works on, the wording of each finding and the schematics were produced by LLMs from the biographies, theme descriptions and PubMed abstracts and have had minimal human review.",
+        "audience": "Prospective trainees, collaborators and anyone curious about how the lab is organized",
+        "href": "playground/experimental-website/index.html",
+        "links": [
+          {
+            "label": "Text version",
+            "href": "playground/experimental-website/index.html#text-version"
+          }
+        ],
+        "provenance": "Designed and built by LLM agents (Claude, Codex and Gemini), November 28, 2026",
+        "review": "Minimal human review",
+        "status": "experimental",
+        "updated": "2026-11-28"
+      }
+    ]
+  },
   "pi": {
     "name": "Dr. Aleksandar Stanic Kostic",
     "shortName": "Aleks Stanic",

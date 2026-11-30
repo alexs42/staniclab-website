@@ -8,6 +8,8 @@
 - [People](people.html): Team members, collaborator network, alumni
 - [Research](research.html): Research directions, publications, methods, model systems
 - [News](news.html): Lab news, UW OB/GYN news mirror (new department posts are merged in the browser at load time), photo gallery, timeline
+- [Digital Playground](playground.html): Experimental, LLM-generated explainers, calculators and education content with minimal or no human review; feedback welcome
+- [Experimental Stanic Lab Website](https://staniclab.org/playground/experimental-website/index.html): Experimental, LLM-generated animated map of the lab's people, research themes and collaborations with minimal human review.
 
 ## Research Themes
 1. **Decidual Immune Regulation** — T cells, innate lymphoid cells, and immune-vascular crosstalk at the maternal-fetal interface

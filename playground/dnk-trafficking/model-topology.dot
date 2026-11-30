@@ -1,0 +1,31 @@
+digraph DecidualModel {
+  graph [rankdir=LR, bgcolor="transparent", pad="0.2", nodesep="0.55", ranksep="0.8", fontname="DejaVu Sans", fontsize=18, compound=true];
+  node [shape=box, style="rounded,filled", fillcolor="white", color="#93b5ad", fontcolor="#153b43", fontname="DejaVu Sans", fontsize=17, margin="0.16,0.12", penwidth=1.4];
+  edge [color="#325d64", fontcolor="#325d64", fontname="DejaVu Sans", fontsize=13, arrowsize=0.8, penwidth=1.6];
+  subgraph cluster_vascular {
+    label="Vascular pools"; color="#bad5df"; fillcolor="#eff7fb"; style="rounded,filled"; margin=22;
+    Vp [label="Vp\nPrecursor"];
+    Vc [label="Vc\nNK input + return"];
+  }
+  subgraph cluster_tissue {
+    label="Tissue states"; color="#d8cbb5"; fillcolor="#fcf8ee"; style="rounded,filled"; margin=24;
+    {rank=same; P; C; R;}
+    P [label="P\nPrecursor"];
+    C [label="C\ncNK-like"];
+    R [label="R\nInitially resident-like", fillcolor="#e3f3ea"];
+    I [label="I\nImmature/adapting", fillcolor="#e3f3ea"];
+    M [label="M\nMature-like"];
+    P -> I [label="differentiation"];
+    C -> I [label="conversion"];
+    I -> M [label="maturation"];
+    R -> M [label="maturation"];
+    R -> R [label="division", color="#23856b", fontcolor="#196d57"];
+    I -> I [label="division", color="#23856b", fontcolor="#196d57"];
+  }
+  Vp -> P [label="entry"];
+  Vc -> C [label="entry"];
+  P -> Vp [label="egress", style=dashed, color="#6b95ad", fontcolor="#4c7892", constraint=false];
+  C -> Vc [style=dashed, color="#6b95ad", constraint=false];
+  I -> Vc [style=dashed, color="#6b95ad", constraint=false];
+  M -> Vc [label="egress", style=dashed, color="#6b95ad", fontcolor="#4c7892", constraint=false];
+}

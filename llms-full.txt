@@ -230,6 +230,29 @@ Communities where our lab presents research, shapes the field, and advocates for
 
 ---
 
+## Digital Playground (experimental)
+
+- [Experimental Stanic Lab Website](https://staniclab.org/playground/experimental-website/index.html): Experimental, LLM-generated animated map of the lab's people, research themes and collaborations with minimal human review.
+
+[Digital Playground](playground.html) is an experimental space for LLM-generated explainers, interactive calculators, animations and education content. The material has had minimal or no human review and may contain scientific or factual errors. It is not medical advice and does not represent reviewed positions of the lab.
+
+### Decidual NK cells: traffic, function and renewal
+
+An illustrated paper explainer for scientists, physician-scientists and graduate trainees. It covers human placental anatomy, decidual natural killer (dNK) cell recognition via KIR2DS1 and HLA-C2, population balance through recruitment, division, phenotype change and death, the mouse serial intravascular staining (SIVS) experiment, and published findings using original figure panels (CC BY 4.0). A separate seven-state population calculator uses constructed scenarios, not scenarios fitted to the experiments.
+
+- Companion paper: Vazquez J, Mohamed MA, et al. Front Immunol. 2024;14:1332943. [PubMed: 38268922](https://pubmed.ncbi.nlm.nih.gov/38268922/) · [DOI: 10.3389/fimmu.2023.1332943](https://doi.org/10.3389/fimmu.2023.1332943)
+- Project: https://staniclab.org/playground/dnk-trafficking/index.html
+- Population calculator: https://staniclab.org/playground/dnk-trafficking/calculator.html
+- Sources and methods: https://staniclab.org/playground/dnk-trafficking/sources.html
+- Provenance: Written and built by LLM agents (Claude and Codex) with Blender-rendered animations; revision 8, September 15, 2026
+- Review: Minimal human review
+- Status: experimental
+- Updated: 2026-09-15
+
+Feedback is encouraged and accepted, including corrections of scientific or factual errors, suggestions for improvement and proposals for new projects. [Connect with us](people.html#connect) through the lab's gated contact page or [open an issue on GitHub](https://github.com/alexs42/staniclab-website/issues).
+
+---
+
 ## Connect with us
 [Get in touch](people.html#connect)
 

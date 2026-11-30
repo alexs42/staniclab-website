@@ -91,10 +91,11 @@
   const pageNames = {
     'people.html': 'People',
     'research.html': 'Research',
-    'news.html': 'News'
+    'news.html': 'News',
+    'playground.html': 'Digital Playground'
   };
 
-  if (pageNames[page]) {
+  if (Object.hasOwn(pageNames, page)) {
     breadcrumbs.push({ name: pageNames[page], url: page });
   }
 

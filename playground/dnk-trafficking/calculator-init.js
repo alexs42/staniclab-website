@@ -1,0 +1,1 @@
+import {initModel} from './model.js';initModel(document.querySelector('#model'),window.DNK_LESSON.model);window.DNK_READY=true;

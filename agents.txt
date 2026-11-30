@@ -27,6 +27,12 @@ Size: ~8KB
 Description: Comprehensive documentation including PI bio, all research themes with scientific detail, complete team roster, collaborator list, grants, publications, methods, and model systems.
 Use-Case: Deep context for detailed queries about the lab's research program.
 
+### Digital Playground
+Path: /playground.html
+Format: HTML with a human/machine view toggle
+Description: Experimental, LLM-generated explainers, interactive calculators, animations and education content with minimal or no human review. May contain scientific or factual errors; not medical advice; does not represent reviewed positions of the lab. Feedback is encouraged and accepted.
+Use-Case: Discover experimental projects, source papers, provenance and review status. Send corrections, improvement suggestions or new project ideas through /people.html#connect or https://github.com/alexs42/staniclab-website/issues.
+
 ### JSON-LD Structured Data
 Format: Schema.org JSON-LD
 Location: Embedded in HTML <head> of every page

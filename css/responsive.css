@@ -26,6 +26,24 @@
   }
 }
 
+/* Keep all top-level links on one row above the hamburger breakpoint. */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .nav-brand,
+  .nav-right {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .nav-links {
+    gap: clamp(0.35rem, 0.8vw, 0.65rem);
+  }
+
+  .nav-links > a,
+  .nav-dropdown-label {
+    font-size: clamp(0.8rem, 1.4vw, var(--text-sm));
+  }
+}
+
 /* --- Tablet (< 1024px) --- */
 @media (max-width: 1024px) {
   .grid-3 {

@@ -1,0 +1,173 @@
+:root { --xl-ink: #0a0714; --xl-text: #f3eee6; --xl-dim: #a79fb8; --xl-banner: 0px; }
+* { box-sizing: border-box; }
+html { background: var(--xl-ink); scroll-behavior: auto; }
+body { margin: 0; color: var(--xl-text); font: 400 1rem/1.5 "Geist", system-ui, sans-serif; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; color: inherit; cursor: pointer; }
+a { color: inherit; text-underline-offset: 4px; }
+button:focus-visible, a:focus-visible, [tabindex]:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+[hidden] { display: none !important; }
+.pg-banner { position: sticky; top: 0; z-index: 30; }
+.xl-skip { position: fixed; top: 8px; left: 16px; z-index: 100; transform: translateY(-160%); padding: 12px; background: var(--xl-ink); }
+.xl-skip:focus { transform: none; }
+.xl-stage { position: relative; height: calc(100vh - var(--xl-banner)); height: calc(100dvh - var(--xl-banner)); overflow: hidden; isolation: isolate; background: var(--xl-ink); }
+.xl-top { position: absolute; top: 21px; left: 3.2%; z-index: 10; pointer-events: none; isolation: isolate; contain: paint; background: var(--xl-ink); backface-visibility: hidden; padding: 6px; margin: -6px; }
+.xl-top a { pointer-events: auto; font-size: 13px; color: var(--xl-dim); }
+.xl-top h1 { font-size: 13px; font-weight: 500; margin: 4px 0 0; }
+.xl-particles, .xl-links, .xl-nodes, .xl-copy, .xl-ui, .xl-annotations { position: absolute; inset: 0; width: 100%; height: 100%; }
+.xl-particles { z-index: 0; pointer-events: none; transform: translateZ(0); }
+.xl-links { z-index: 1; overflow: visible; pointer-events: none; }
+.xl-links path { fill: none; stroke-width: 1; }
+.xl-vignette { position: absolute; z-index: 2; pointer-events: none; opacity: 0; border: 1px solid transparent; background: #0a07148c; }
+.xl-nodes { z-index: 3; pointer-events: none; }
+.xl-node { position: absolute; top: 0; left: 0; padding: 0; border: 0; border-radius: 50%; background: transparent; opacity: 0; pointer-events: none; will-change: transform; text-decoration: none; }
+.xl-disc { width: 100%; height: 100%; display: grid; place-items: center; border: 1px solid #c4bacf; border-radius: 50%; overflow: hidden; color: var(--xl-text); background: #211b30; font-size: clamp(10px, 1.05vw, 17px); line-height: 1; }
+.xl-disc img { display: block; width: 100%; height: 100%; object-fit: cover; transform: translateZ(0); }
+.xl-node[data-kind="theme"] .xl-disc { border: 2px solid var(--node-color); box-shadow: 0 0 22px color-mix(in srgb, var(--node-color) 18%, transparent); }
+.xl-node[data-kind="theme"] img { opacity: 0.8; }
+.xl-node[data-kind="alumni"] .xl-disc { border: 2px dashed #c4bacf; padding: 2px; }
+.xl-node[data-kind="alumni"] img { border-radius: 50%; }
+.xl-node[data-kind="collaborator"] .xl-disc { background: var(--xl-ink); border-color: #e7d9ff; }
+.xl-node[data-kind="paper"] .xl-disc { border: 0; background: var(--node-color); box-shadow: 0 0 9px color-mix(in srgb, var(--node-color) 30%, transparent); }
+.xl-node[data-kind="paper"]:hover, .xl-node[data-kind="paper"]:focus-visible { outline: 2px solid var(--node-color); outline-offset: 4px; }
+.xl-node-label { position: absolute; color: var(--xl-text); font-size: 12px; line-height: 1.2; font-weight: 400; text-align: center; pointer-events: none; text-shadow: 0 0 3px #0a0714, 0 0 6px #0a0714, 0 1px 10px #0a0714; overflow-wrap: normal; }
+.xl-node[data-kind="theme"] .xl-node-label { color: var(--node-color); font-weight: 500; }
+.xl-copy { z-index: 4; pointer-events: none; }
+.xl-copy-block { position: absolute; left: 3.2%; width: 32%; top: 20%; max-height: calc(80% - 90px); overflow: auto; padding: 3px 10px 8px 0; opacity: 0; visibility: hidden; scrollbar-width: thin; scrollbar-color: #695978 transparent; overscroll-behavior: contain; }
+.xl-copy-block.is-visible { visibility: visible; pointer-events: auto; }
+.xl-copy-block h2 { margin: 0; font: 400 clamp(2.4rem, 5.6vw, 6.2rem)/0.98 "Instrument Serif", Georgia, serif; letter-spacing: -0.025em; text-wrap: pretty; }
+.xl-copy-block p { max-width: 44ch; margin: 24px 0 0; color: #c8c0d5; font-size: clamp(1rem, 1.28vw, 1.2rem); line-height: 1.55; }
+.xl-copy-block[data-kind="question"] { top: 19%; width: 61%; }
+.xl-copy-block[data-kind="question"] h2 { font-size: clamp(3rem, 7.8vw, 8.4rem); max-width: 14ch; }
+.xl-copy-block[data-kind="question"] p { margin-top: 28px; max-width: 44ch; }
+.xl-population { position: absolute; right: 5%; font-size: 13px; }
+.xl-population.upper { top: 30%; color: #ff8fa3; }
+.xl-population.lower { top: 79%; color: #7cc6ff; }
+.xl-question-labels { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+.xl-copy-block[data-kind="focus"], .xl-copy-block[data-kind="discovery"] { top: 13%; max-height: calc(87% - 90px); }
+.xl-copy-block[data-kind="focus"] h2 { color: var(--theme-color); font-size: clamp(2.4rem, 4.2vw, 5rem); }
+.xl-copy-block .xl-subtitle { font-size: 16px; line-height: 1.4; color: var(--xl-text); margin-top: 18px; }
+.xl-copy-block .xl-summary { font-size: 15px; line-height: 1.5; margin-top: 12px; }
+.xl-focus-list { margin: 15px 0 0; font-size: 13px; line-height: 1.5; }
+.xl-focus-list dt { color: var(--theme-color); margin: 10px 0 3px; }
+.xl-focus-list dd { margin: 0; color: #c8c0d5; }
+.xl-key-papers h4 { color: var(--theme-color, var(--xl-text)); font-size: 13px; font-weight: 500; margin: 18px 0 6px; }
+.xl-key-papers ul { padding: 0; margin: 0; list-style: none; }
+.xl-key-papers li { font-size: 13px; line-height: 1.45; margin: 7px 0; }
+.xl-copy-block[data-kind="discovery"] h2 { font-size: clamp(1.7rem, 2.9vw, 3.1rem); line-height: 1.05; letter-spacing: -0.015em; }
+.xl-copy-block .xl-theme-line { margin: 0 0 17px; color: var(--theme-color); font-size: 14px; line-height: 1.35; }
+.xl-copy-block .xl-finding { font-size: clamp(1rem, 1.16vw, 1.2rem); line-height: 1.55; margin: 20px 0; }
+.xl-copy-block .xl-citation { font-size: 13px; line-height: 1.55; margin: 14px 0 0; color: var(--xl-dim); }
+.xl-citation a { color: var(--xl-text); }
+.xl-paper-note { display: block; color: var(--xl-dim); }
+.xl-copy-block .xl-discovery-link { font-size: 13px; margin-top: 14px; }
+.xl-portrait { display: none; }
+.xl-exits { display: flex; flex-direction: column; gap: 12px; margin-top: 28px; align-items: flex-start; }
+.xl-exits a { font-size: 15px; }
+.xl-ui { z-index: 5; pointer-events: none; isolation: isolate; transform: translateZ(0); }
+.xl-player { position: absolute; left: 3.2%; right: 3.2%; bottom: 10px; height: 62px; background: var(--xl-ink); }
+.xl-progress { display: flex; gap: 4px; height: 17px; width: 100%; }
+.xl-segment { display: block; position: relative; flex: 1; min-width: 0; height: 17px; border: 0; padding: 7px 0; background: transparent; pointer-events: auto; }
+.xl-segment::before, .xl-segment span { content: ""; display: block; position: absolute; top: 7px; height: 3px; left: 0; width: 100%; background: var(--segment-color); }
+.xl-segment::before { opacity: 0.22; }
+.xl-segment span { transform: scaleX(var(--fill, 0)); transform-origin: left; }
+.xl-segment.is-current::before { opacity: 0.5; }
+.xl-segment.is-current::after { content: ""; width: 4px; height: 4px; background: var(--segment-color); position: absolute; top: 0; left: 0; border-radius: 50%; }
+.xl-segment.xl-chapter { margin-left: 9px; }
+.xl-controls { display: flex; gap: 6px; align-items: center; height: 43px; }
+.xl-controls button { border: 0; padding: 0; width: 42px; height: 40px; background: transparent; font-size: 23px; line-height: 1; pointer-events: auto; flex-shrink: 0; }
+.xl-controls .xl-play { font-size: 18px; }
+.xl-controls button:disabled { opacity: 0.25; cursor: default; }
+.xl-scene-name { font-size: 13px; margin-left: 12px; max-width: 46%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--xl-dim); }
+.xl-skip-film { position: absolute; right: 2.6%; top: 14px; background: #0a0714a6; border: 1px solid #514562; width: 42px; height: 42px; font-size: 29px; line-height: 1; pointer-events: auto; }
+.xl-legend { position: absolute; right: 0; bottom: 12px; display: flex; gap: 15px; color: var(--xl-dim); font-size: 11px; }
+.xl-legend span { display: flex; align-items: center; gap: 6px; }
+.xl-legend i { display: inline-block; width: 9px; height: 9px; border: 1px solid currentColor; border-radius: 50%; }
+.xl-legend .person, .xl-legend .paper { background: currentColor; }
+.xl-legend .alumni { border-style: dashed; }
+.xl-legend .theme { width: 12px; height: 12px; }
+.xl-annotations { pointer-events: none; }
+.xl-year { position: absolute; transform: translateX(-50%); font-size: 12px; color: var(--xl-dim); font-variant-numeric: tabular-nums; }
+.xl-timeline-baseline { position: absolute; height: 1px; background: #514562; }
+.xl-recent { position: absolute; border: solid #514562; border-width: 0 1px 1px; text-align: center; font-size: 12px; padding: 0 0 6px; color: var(--xl-text); }
+.xl-author-group { position: absolute; font-size: 12px; line-height: 1.25; color: var(--xl-dim); text-align: center; }
+.xl-selection { position: absolute; left: 3.2%; top: 13%; width: 32%; max-height: calc(87% - 90px); overflow: auto; background: #15102a; border: 1px solid #514562; padding: 20px; pointer-events: auto; scrollbar-width: thin; scrollbar-color: #695978 transparent; }
+.xl-selection h3 { font-size: 22px; font-weight: 500; line-height: 1.15; margin: 0 25px 10px 0; }
+.xl-selection p { margin: 8px 0; font-size: 14px; line-height: 1.45; color: #c8c0d5; }
+.xl-selection a { font-size: 13px; }
+.xl-clear { position: absolute; right: 8px; top: 6px; width: 32px; height: 32px; font-size: 24px; border: 0; background: transparent; }
+.xl-stage[data-selected="true"] .xl-copy-block[data-kind="explore"] { visibility: hidden; }
+.xl-motion-previous { position: absolute; inset: 0; z-index: 6; pointer-events: none; }
+.xl-motion-previous * { pointer-events: none !important; }
+.xl-text { max-width: 850px; padding: 100px 32px; margin: auto; scroll-margin-top: calc(var(--xl-banner) + 35px); }
+.xl-text:empty { display: none; }
+.xl-text h2 { font: 400 clamp(2.4rem, 5vw, 4rem)/1 "Instrument Serif", Georgia, serif; margin: 0 0 25px; }
+.xl-text h3 { font: 400 2.2rem/1.1 "Instrument Serif", Georgia, serif; margin: 60px 0 18px; }
+.xl-text h4 { font-size: 1rem; font-weight: 500; margin: 24px 0 10px; }
+.xl-text h5 { font-size: 1.1rem; font-weight: 500; margin: 32px 0 10px; }
+.xl-text p, .xl-text li { color: #c8c0d5; }
+.xl-text ul, .xl-text ol { padding-left: 1.2em; }
+.xl-text li { margin: 8px 0; }
+.xl-text .xl-directory > li, .xl-text .xl-publications > li { margin: 24px 0; }
+.xl-text .xl-directory p, .xl-text .xl-publications p { margin: 6px 0; }
+.xl-text .xl-key-papers li { font-size: 1rem; }
+.xl-noscript { padding: 110px 32px; max-width: 700px; margin: auto; }
+body:has(.xl-noscript) .xl-stage { display: none; }
+@media (max-width: 899px), (orientation: portrait) {
+  .xl-top { top: 11px; left: 5%; }
+  .xl-top a { font-size: 12px; }
+  .xl-top h1 { font-size: 11px; margin-top: 2px; }
+  .xl-skip-film { width: 34px; height: 34px; top: 12px; right: 4%; font-size: 25px; }
+  .xl-copy-block { left: 5%; top: 10%; width: 90%; height: 23%; max-height: none; padding-right: 5px; }
+  .xl-copy-block h2 { font-size: clamp(2rem, 8.7vw, 3.4rem); line-height: 1; }
+  .xl-copy-block p { margin-top: 10px; font-size: 13px; line-height: 1.4; max-width: 46ch; }
+  .xl-copy-block[data-kind="question"] { top: 18%; width: 90%; height: 53%; }
+  .xl-copy-block[data-kind="question"] h2 { font-size: clamp(3.1rem, 13vw, 5rem); }
+  .xl-copy-block[data-kind="question"] p { font-size: 15px; margin-top: 22px; max-width: 34ch; }
+  .xl-population { font-size: 12px; right: 5%; }
+  .xl-population.upper { top: 67%; }
+  .xl-population.lower { top: 84%; }
+  .xl-copy-block[data-kind="focus"] { top: 10%; height: 23%; max-height: none; border-bottom: 1px solid #40354e; }
+  .xl-copy-block[data-kind="focus"] h2 { font-size: 30px; line-height: 1; }
+  .xl-copy-block .xl-subtitle { font-size: 13px; line-height: 1.35; margin-top: 10px; }
+  .xl-copy-block .xl-summary { font-size: 13px; margin-top: 10px; }
+  .xl-focus-list { font-size: 12px; margin-top: 10px; }
+  .xl-focus-list dt { margin-top: 9px; }
+  .xl-copy-block[data-kind="focus"] .xl-key-papers { display: none; }
+  .xl-copy-block[data-kind="discovery"] { top: 10%; height: 31%; max-height: none; border-bottom: 1px solid #40354e; }
+  .xl-copy-block[data-kind="discovery"] h2 { font-size: clamp(1.55rem, 6.6vw, 2.3rem); line-height: 1.05; }
+  .xl-copy-block .xl-theme-line { font-size: 12px; margin-bottom: 9px; }
+  .xl-copy-block .xl-finding { font-size: 13px; line-height: 1.4; margin: 10px 0; }
+  .xl-copy-block .xl-citation { font-size: 11px; margin: 8px 0 0; }
+  .xl-copy-block .xl-discovery-link { font-size: 11px; margin: 7px 0; }
+  .xl-landscape { display: none; }
+  .xl-portrait { display: block; }
+  .xl-disc { font-size: 10px; }
+  .xl-stage[data-kind="people"] .xl-disc { font-size: 13px; }
+  .xl-player { left: 4%; right: 4%; bottom: 5px; height: 59px; }
+  .xl-progress { gap: 3px; }
+  .xl-segment.xl-chapter { margin-left: 5px; }
+  .xl-controls { gap: 2px; }
+  .xl-controls button { width: 36px; height: 38px; }
+  .xl-scene-name { font-size: 11px; margin-left: 7px; max-width: calc(100% - 122px); }
+  .xl-legend { display: flex; bottom: 64px; gap: 9px; }
+  .xl-legend span { font-size: 0; gap: 0; }
+  .xl-stage[data-kind="papers"] .xl-legend span:last-child { font-size: 10px; gap: 5px; }
+  .xl-author-group { font-size: 10px; }
+  .xl-stage[data-kind="discovery"] .xl-node-label { overflow-wrap: normal; font-size: 10px !important; letter-spacing: -0.01em; }
+  .xl-year, .xl-recent { font-size: 11px; }
+  .xl-exits { flex-flow: row wrap; column-gap: 15px; row-gap: 7px; margin-top: 10px; }
+  .xl-exits a { font-size: 12px; }
+  .xl-selection { left: 4%; top: 9%; width: 92%; height: 24%; max-height: none; padding: 12px 16px; }
+  .xl-selection h3 { font-size: 18px; margin-bottom: 6px; }
+  .xl-selection p { font-size: 12px; margin: 5px 0; }
+  .xl-selection a { font-size: 12px; }
+  .xl-text { padding: 80px 22px; }
+}
+@media (min-width: 1600px) and (min-height: 900px) {
+  .xl-copy-block[data-kind="focus"] h2 { font-size: 5rem; }
+  .xl-copy-block .xl-subtitle { font-size: 19px; }
+  .xl-copy-block .xl-summary { font-size: 18px; }
+  .xl-focus-list, .xl-key-papers h4, .xl-key-papers li { font-size: 15px; }
+  .xl-copy-block .xl-citation { font-size: 15px; }
+}

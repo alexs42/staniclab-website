@@ -1,0 +1,6 @@
+{
+  "source": "GPT-website-Example/lib/dnk-model.ts",
+  "sha256": "5c6a4fbd1942753051d6daf776cd84064e843e04d2f8d645fa7cfe2bc708deda",
+  "method": "node:module stripTypeScriptTypes; equations unchanged",
+  "node": "v22.18.0"
+}

@@ -170,7 +170,8 @@
     'index.html':    'images/hero/hero-A.png',
     'people.html':   'images/hero/hero-A-blend.png',
     'research.html': 'images/hero/hero-C-blend.png',
-    'news.html':     'images/hero/hero-C.png'
+    'news.html':     'images/hero/hero-C.png',
+    'playground.html': 'images/hero/hero-B-blend.png'
   };
 
   function setPageHeroImage() {
@@ -203,11 +204,12 @@
   function getHeroVideo() {
     const params = new URLSearchParams(window.location.search);
     const explicit = params.get('hero');
-    if (explicit && HERO_VIDEOS[explicit]) return HERO_VIDEOS[explicit];
+    // Own keys only, so ?hero=constructor and similar do not match inherited properties
+    if (explicit && Object.hasOwn(HERO_VIDEOS, explicit)) return HERO_VIDEOS[explicit];
 
     // Auto-assign by page
     const key = PAGE_VIDEOS[currentPageFile()];
-    if (key && HERO_VIDEOS[key]) return HERO_VIDEOS[key];
+    if (key && Object.hasOwn(HERO_VIDEOS, key)) return HERO_VIDEOS[key];
     return null;
   }
 
@@ -455,7 +457,7 @@
 PI: [${LAB_DATA.pi.name}, ${LAB_DATA.pi.credentials}](${LAB_DATA.pi.links.orcid})
     ${LAB_DATA.pi.roles.join(' | ')}
 
-Pages: [Home](index.html) | [People](people.html) | [Research](research.html) | [News](news.html)
+Pages: [Home](index.html) | [People](people.html) | [Research](research.html) | [News](news.html) | [Digital Playground](playground.html)
 Data:  [llms.txt](llms.txt) | [llms-full.txt](llms-full.txt) | [agents.txt](agents.txt) | [sitemap.xml](sitemap.xml)`);
 
     // ── HOME PAGE ──
@@ -663,6 +665,40 @@ societies:
 ${(LAB_DATA.societies || []).map(s => `  - abbrev: ${q(s.abbrev)}\n    name: ${q(s.name)}` + (s.url ? `\n    url: ${q(s.url)}` : '')).join('\n')}`);
     }
 
+    // ── DIGITAL PLAYGROUND ──
+    const playgroundProjects = document.getElementById('playground-projects');
+    if (playgroundProjects && LAB_DATA.playground) {
+      const playground = LAB_DATA.playground;
+      const projects = playground.items.map(item => [
+        `  - id: ${q(item.id)}`,
+        `    title: ${q(item.title)}`,
+        `    kind: ${q(item.kind)}`,
+        `    summary: ${block(item.summary, 6)}`,
+        `    audience: ${q(item.audience)}`,
+        `    url: ${q(item.href)}`,
+        (item.links || []).length
+          ? `    links:\n${item.links.map(link => `      - label: ${q(link.label)}\n        url: ${q(link.href)}`).join('\n')}`
+          : '    links: []',
+        item.paper
+          ? `    paper:\n      pmid: ${q(item.paper.pmid)}\n      doi: ${q(item.paper.doi)}\n      citation: ${q(item.paper.citation)}`
+          : '    paper: null',
+        `    provenance: ${q(item.provenance)}`,
+        `    review: ${q(item.review)}`,
+        `    status: ${q(item.status)}`,
+        `    updated: ${q(item.updated)}`
+      ].join('\n')).join('\n');
+      injectMachine(playgroundProjects,
+`warning: ${q('Experimental, LLM-generated content with minimal or no human review. May contain errors; not medical advice; does not represent reviewed positions of the lab.')}
+projects:${projects ? '\n' + projects : ' []'}
+feedback:
+  invitation: ${block(playground.feedback, 4)}
+  routes:
+    - label: ${q('Connect with us')}
+      url: ${q('people.html#connect')}
+    - label: ${q('Open an issue on GitHub')}
+      url: ${q('https://github.com/alexs42/staniclab-website/issues')}`);
+    }
+
     // ── NEWS PAGE ──
     const uwNews = document.getElementById('uw-news');
     if (uwNews) {
@@ -762,11 +798,11 @@ ${milestones}`);
       const from = POSITIONS[conn.from];
       const to   = POSITIONS[conn.to];
       if (!from || !to) return '';
-      const isStrong = conn.strength === 'strong';
+      const strength = conn.strength === 'strong' ? 'strong' : 'moderate';
       return `<line
         x1="${from.x}" y1="${from.y}"
         x2="${to.x}"   y2="${to.y}"
-        class="theme-conn theme-conn--${conn.strength}"
+        class="theme-conn theme-conn--${strength}"
         vector-effect="non-scaling-stroke"
       />`;
     }).join('\n      ');
