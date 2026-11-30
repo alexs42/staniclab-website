@@ -5,7 +5,8 @@
  * (LAB_DATA) when the page loads. This file holds only what data.js does not:
  * the wording of each step, the display colours, and the list of research themes
  * each person works on. That list was compiled from the "focus" and "bio" text of
- * each person and from the theme descriptions in data.js. A name that no longer
+ * each person and from the theme descriptions in data.js, and was reviewed by the
+ * principal investigator on November 30, 2026. A name that no longer
  * exists in data.js is ignored; a person missing from the list is drawn without
  * threads.
  */
@@ -49,7 +50,7 @@
       'Dr. Logan Keding': ['tissue', 'platforms'],
       'Mona Mohamed': ['mfi'],
       'Marco Cordero': ['tissue', 'platforms'],
-      'Fernanda Leyva Jaimes': ['mfi', 'pcos', 'pe'],
+      'Fernanda Leyva Jaimes': ['mfi', 'pcos'],
       'Riley Huddleston': ['pcos'],
       'Emily Grimes': ['pcos'],
       'Eavan Finnerty': ['pcos', 'pe'],
