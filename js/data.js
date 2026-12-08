@@ -1541,7 +1541,106 @@ const LAB_DATA = {
       "initials": "SBe",
       "bio": "Sophia joined the lab in January 2023 as an undergraduate researcher and worked with research specialist Fernanda Leyva Jaimes on the lab's clinical biomarker program, contributing to a study of longitudinal serum biomarkers through ten days postpartum in patients with and without hypertensive disorders of pregnancy that was presented at the 2025 SRI Annual Scientific Meeting. She earned her BS in Biochemistry with a Certificate in Gender and Women's Studies from UW–Madison in May 2025, having been drawn to the lab by an interest in women's health and in the immune cell networks of the maternal-fetal interface."
     }
-  ]
+  ],
+  "lectures": {
+    "intro": "Lectures, seminars and invited talks from the lab, newest first. Each entry opens the presentation itself or its companion pages with resources and citations.",
+    "items": [
+      {
+        "id": "2026-12-08-obgyn955",
+        "date": "2026-12-08",
+        "event": "OBS&GYN 955: Scientist and Society",
+        "venue": "Department of Obstetrics and Gynecology, UW–Madison",
+        "title": "Something Agentic this way comes: Technology and Responsible use in Science",
+        "presenters": "Aleks Stanic, MD, PhD, and Ian Bird, PhD",
+        "summary": "The artificial intelligence part of a session in the course OBS&GYN 955, Scientist and Society. It explains what distinguishes an algorithm from an agent, how a large language model produces text, how an agent is built around such a model, how Dr. Stanic's own use of AI agents grew over one year, and what agents promise and endanger in science.",
+        "parts": [
+          "Algorithms and language models",
+          "From language model to agent",
+          "One scientist's year with agents, measured",
+          "Promise, peril and the rules"
+        ],
+        "image": "images/lectures/2026-12-08-obgyn955.jpg",
+        "hosted": true,
+        "links": [
+          {
+            "label": "Open the presentation",
+            "href": "lectures/2026-12-08-obgyn955/index.html"
+          }
+        ],
+        "note": "This presentation is password protected. Once opened it runs in the browser: use the arrow keys, the space bar or a tap to advance, and ? for the list of keys."
+      },
+      {
+        "id": "2026-11-17-bright-minds",
+        "date": "2026-11-17",
+        "event": "WNPRC Bright Minds Seminar",
+        "venue": "Wisconsin National Primate Research Center",
+        "title": "The Promise, Perils, and Responsible Use of LLMs and AI Agents in Science",
+        "presenters": "Aleks Stanic, MD, PhD",
+        "summary": "Companion pages for the seminar: all 46 slides as a web page with three animations, five rules for using these tools, the Red Line for research data, current models and coding agents, every source behind the slides, and a worked example of an agent run.",
+        "parts": [],
+        "image": "images/lectures/2026-11-17-bright-minds.jpg",
+        "hosted": false,
+        "links": [
+          {
+            "label": "Follow the slides",
+            "href": "https://alexs42.github.io/BrightMinds-Resources/presentation.html"
+          },
+          {
+            "label": "Resources",
+            "href": "https://alexs42.github.io/BrightMinds-Resources/read.html"
+          },
+          {
+            "label": "Citations",
+            "href": "https://alexs42.github.io/BrightMinds-Resources/citations.html"
+          },
+          {
+            "label": "Worked example",
+            "href": "https://alexs42.github.io/MRSi-Resources/explainer.html"
+          },
+          {
+            "label": "Companion site",
+            "href": "https://alexs42.github.io/BrightMinds-Resources/"
+          }
+        ],
+        "note": "The worked example is unreviewed agent output, shown as a demonstration of method. It is not medical advice."
+      },
+      {
+        "id": "2026-07-28-mrsi",
+        "date": "2026-07-28",
+        "event": "MRSi 2026, invited talk",
+        "venue": "Drake Hotel, Chicago",
+        "title": "Removing the Thorn From the Rose: How Best to Use LLMs",
+        "presenters": "Aleksandar Stanic-Kostic, MD, PhD",
+        "summary": "Companion pages for the invited talk: the whole talk as a web page, four rules for using large language models, the red line on patient data, the tools met in clinic, where to learn more, an agent demonstration comparing fresh and frozen embryo transfer, and every study behind the talk.",
+        "parts": [],
+        "image": "images/lectures/2026-07-28-mrsi.jpg",
+        "hosted": false,
+        "links": [
+          {
+            "label": "Follow the presentation",
+            "href": "https://alexs42.github.io/MRSi-Resources/presentation.html"
+          },
+          {
+            "label": "Resources",
+            "href": "https://alexs42.github.io/MRSi-Resources/read.html"
+          },
+          {
+            "label": "Agent demonstration",
+            "href": "https://alexs42.github.io/MRSi-Resources/explainer.html"
+          },
+          {
+            "label": "Citations",
+            "href": "https://alexs42.github.io/MRSi-Resources/citations.html"
+          },
+          {
+            "label": "Companion site",
+            "href": "https://alexs42.github.io/MRSi-Resources/"
+          }
+        ],
+        "note": "The agent demonstration is unreviewed agent output, shown as a demonstration of method. It is not a clinical document and not medical advice."
+      }
+    ]
+  }
 };
 
 // Export for use in other modules

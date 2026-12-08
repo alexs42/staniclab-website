@@ -27,20 +27,25 @@
 }
 
 /* Keep all top-level links on one row above the hamburger breakpoint. */
-@media (min-width: 769px) and (max-width: 1200px) {
+@media (min-width: 1024px) and (max-width: 1440px) {
   .nav-brand,
   .nav-right {
     flex-shrink: 0;
     white-space: nowrap;
   }
 
+  .nav-dropdown {
+    display: flex;
+    align-items: center;
+  }
+
   .nav-links {
-    gap: clamp(0.35rem, 0.8vw, 0.65rem);
+    gap: clamp(0.35rem, 1.1vw, 1.1rem);
   }
 
   .nav-links > a,
   .nav-dropdown-label {
-    font-size: clamp(0.8rem, 1.4vw, var(--text-sm));
+    font-size: clamp(0.875rem, 1.18vw, var(--text-sm));
   }
 }
 
@@ -51,16 +56,8 @@
   }
 }
 
-/* --- Mobile (< 768px) --- */
-@media (max-width: 768px) {
-  :root {
-    --section-padding: 4rem 0;
-    --text-5xl: 2.25rem;
-    --text-4xl: 2rem;
-    --text-3xl: 1.75rem;
-    --nav-height: 60px;
-  }
-
+/* Use the full-label menu on tablets below the desktop navigation widths. */
+@media (max-width: 1023px) {
   /* Nav: hamburger menu */
   .nav-links {
     display: none;
@@ -73,6 +70,8 @@
     border-bottom: 1px solid var(--border-color);
     padding: var(--space-md);
     gap: 0;
+    max-height: calc(100dvh - var(--nav-height));
+    overflow-y: auto;
   }
 
   .nav-links.open {
@@ -123,6 +122,18 @@
     display: flex;
   }
 
+}
+
+/* --- Mobile (< 768px) --- */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 4rem 0;
+    --text-5xl: 2.25rem;
+    --text-4xl: 2rem;
+    --text-3xl: 1.75rem;
+    --nav-height: 60px;
+  }
+
   /* Full-viewport sections: reduce on mobile */
   .section--full {
     min-height: auto;
@@ -144,6 +155,28 @@
 
   .hero-content {
     padding-top: var(--nav-height);
+  }
+
+  /* Lectures: swipeable tabs and preview above the text. */
+  .lectures-hero .hero-content {
+    padding: 0 var(--space-md);
+  }
+
+  .lectures-hero .hero-tagline {
+    font-size: var(--text-base);
+  }
+
+  .lectures-tabs {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+  }
+
+  .lectures-tab {
+    flex: 0 0 16rem;
+  }
+
+  .lectures-panel--with-preview {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   /* Grids: single column */

@@ -171,6 +171,7 @@
     'people.html':   'images/hero/hero-A-blend.png',
     'research.html': 'images/hero/hero-C-blend.png',
     'news.html':     'images/hero/hero-C.png',
+    'lectures.html': 'images/hero/hero-B-blend.png',
     'playground.html': 'images/hero/hero-B-blend.png'
   };
 
@@ -457,7 +458,7 @@
 PI: [${LAB_DATA.pi.name}, ${LAB_DATA.pi.credentials}](${LAB_DATA.pi.links.orcid})
     ${LAB_DATA.pi.roles.join(' | ')}
 
-Pages: [Home](index.html) | [People](people.html) | [Research](research.html) | [News](news.html) | [Digital Playground](playground.html)
+Pages: [Home](index.html) | [People](people.html) | [Research](research.html) | [News](news.html) | [Lectures & Presentations](lectures.html) | [Digital Playground](playground.html)
 Data:  [llms.txt](llms.txt) | [llms-full.txt](llms-full.txt) | [agents.txt](agents.txt) | [sitemap.xml](sitemap.xml)`);
 
     // ── HOME PAGE ──
@@ -665,6 +666,29 @@ societies:
 ${(LAB_DATA.societies || []).map(s => `  - abbrev: ${q(s.abbrev)}\n    name: ${q(s.name)}` + (s.url ? `\n    url: ${q(s.url)}` : '')).join('\n')}`);
     }
 
+    // ── LECTURES & PRESENTATIONS ──
+    const lecturesSection = document.getElementById('lectures');
+    if (lecturesSection && LAB_DATA.lectures) {
+      const lectures = [...LAB_DATA.lectures.items]
+        .sort((a, b) => String(b.date).localeCompare(String(a.date)))
+        .map(item => [
+          `  - date: ${q(item.date)}`,
+          `    event: ${q(item.event)}`,
+          `    venue: ${q(item.venue)}`,
+          `    title: ${q(item.title)}`,
+          `    presenters: ${q(item.presenters)}`,
+          `    summary: ${block(item.summary, 6)}`,
+          `    parts:${list(item.parts, 6)}`,
+          `    hosted: ${item.hosted ? 'true' : 'false'}`,
+          (item.links || []).length
+            ? `    links:\n${item.links.map(link => `      - label: ${q(link.label)}\n        url: ${q(safeHref(link.href) === '#' ? '#' : link.href)}`).join('\n')}`
+            : '    links: []',
+          `    note: ${q(item.note)}`
+        ].join('\n')).join('\n');
+      injectMachine(lecturesSection.querySelector('.lectures-container'),
+`lectures:${lectures ? '\n' + lectures : ' []'}`);
+    }
+
     // ── DIGITAL PLAYGROUND ──
     const playgroundProjects = document.getElementById('playground-projects');
     if (playgroundProjects && LAB_DATA.playground) {
@@ -766,7 +790,7 @@ ${milestones}`);
     });
     const pre = document.createElement('pre');
     pre.className = 'machine-block';
-    pre.textContent = mdText;
+    pre.innerHTML = escapeHtml(mdText);
     div.appendChild(copyBtn);
     div.appendChild(pre);
     parent.appendChild(div);

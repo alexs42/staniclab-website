@@ -230,6 +230,16 @@ Communities where our lab presents research, shapes the field, and advocates for
 
 ---
 
+## Lectures & Presentations
+
+[Browse lectures and presentations](https://staniclab.org/lectures.html), newest first.
+
+- 2026-12-08 — OBS&GYN 955: Scientist and Society: [Something Agentic this way comes: Technology and Responsible use in Science](https://staniclab.org/lectures/2026-12-08-obgyn955/index.html) (password protected)
+- 2026-11-17 — WNPRC Bright Minds Seminar: [The Promise, Perils, and Responsible Use of LLMs and AI Agents in Science](https://alexs42.github.io/BrightMinds-Resources/presentation.html)
+- 2026-07-28 — MRSi 2026, invited talk: [Removing the Thorn From the Rose: How Best to Use LLMs](https://alexs42.github.io/MRSi-Resources/presentation.html)
+
+---
+
 ## Digital Playground (experimental)
 
 - [Experimental Stanic Lab Website](https://staniclab.org/playground/experimental-website/index.html): Experimental, LLM-generated animated map of the lab's people, research themes and collaborations with minimal human review.

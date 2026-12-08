@@ -27,6 +27,12 @@ Size: ~8KB
 Description: Comprehensive documentation including PI bio, all research themes with scientific detail, complete team roster, collaborator list, grants, publications, methods, and model systems.
 Use-Case: Deep context for detailed queries about the lab's research program.
 
+### Lectures & Presentations
+Path: /lectures.html
+Format: HTML with a human/machine view toggle
+Description: Lectures, seminars and invited talks, newest first, with presentation links and companion resources. Each lecture has a date, event, venue, title, presenters, summary, parts, hosting status, links and notes.
+Use-Case: Discover talks and their resources; use the lecture ID in the URL hash to select a talk, or machine mode for the complete YAML lecture list.
+
 ### Digital Playground
 Path: /playground.html
 Format: HTML with a human/machine view toggle

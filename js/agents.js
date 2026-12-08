@@ -92,6 +92,7 @@
     'people.html': 'People',
     'research.html': 'Research',
     'news.html': 'News',
+    'lectures.html': 'Lectures & Presentations',
     'playground.html': 'Digital Playground'
   };
 
