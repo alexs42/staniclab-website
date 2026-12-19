@@ -10,7 +10,7 @@
 - [News](news.html): Lab news, UW OB/GYN news mirror (new department posts are merged in the browser at load time), photo gallery, timeline
 - [Lectures & Presentations](lectures.html): Lectures, seminars and invited talks with presentations, companion resources and citations
 - [Digital Playground](playground.html): Experimental, LLM-generated explainers, calculators and education content with minimal or no human review; feedback welcome
-- [LegendPlex Analyzer](https://github.com/alexs42/LegendPlexAnalyzer): Experimental research software, written by LLM agents under the direction of the principal investigator with minimal human review of the code, that converts the flow cytometry files of a LEGENDplex bead immunoassay plate into concentrations on the operator's own computer; source code and guides on GitHub.
+- [LegendPlex Analyzer](https://github.com/alexs42/LegendPlexAnalyzer): Experimental research software, written by LLM agents under the direction of the principal investigator with minimal human review of the code, that converts the flow cytometry files of a LEGENDplex bead immunoassay plate into concentrations on the operator's own computer; source code, guides and installers for Windows and macOS on GitHub.
 - [Experimental Stanic Lab Website](https://staniclab.org/playground/experimental-website/index.html): Experimental, LLM-generated animated map of the lab's people, research themes and collaborations with minimal human review.
 
 ## Lectures & Presentations
