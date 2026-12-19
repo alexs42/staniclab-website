@@ -30,6 +30,32 @@ const LAB_DATA = {
     "feedback": "We welcome and accept corrections of scientific or factual errors, suggestions for improvement and proposals for new projects. Use either route below to share feedback with us.",
     "items": [
       {
+        "id": "legendplex-analyzer",
+        "title": "LegendPlex Analyzer",
+        "kind": "Research software",
+        "summary": "An application, version 0.1.0, that converts the flow cytometry files of one LEGENDplex bead immunoassay plate into concentrations. It separates the two bead sizes on scatter plots, identifies each bead population by its classification signal, fits a four- or five-parameter standard curve for each analyte, estimates detection and quantification limits, and reports concentrations with and without adjustment for sample dilution. Sparse, split or uncertain bead populations are flagged for the operator to review. The analysis runs on the operator's own computer and opens in a web browser. An optional Assistant, switched off by default, can explain the plots and prepare entries for the operator to accept. It works with a language model on the local network or with a cloud service, and a request to a cloud service is shown in full and sent only after the operator confirms it. The software was checked on simulated plates and on one public data set, and it has not been validated for diagnostic or regulated use. The source code, seven guides and the licence (PolyForm Noncommercial 1.0.0) are on GitHub; the application runs from source on Windows, macOS or Linux with Python 3.10 or later. LEGENDplex is a trademark of BioLegend, Inc., and the software is independent of BioLegend.",
+        "audience": "Laboratories that run LEGENDplex bead immunoassays on a flow cytometer",
+        "href": "https://github.com/alexs42/LegendPlexAnalyzer",
+        "links": [
+          {
+            "label": "Quick Start",
+            "href": "https://github.com/alexs42/LegendPlexAnalyzer/blob/main/docs/QUICK-START.md"
+          },
+          {
+            "label": "Methods and validation",
+            "href": "https://github.com/alexs42/LegendPlexAnalyzer/blob/main/docs/METHODS-AND-VALIDATION.md"
+          },
+          {
+            "label": "Guides as PDF",
+            "href": "https://github.com/alexs42/LegendPlexAnalyzer/releases/tag/v0.1.0"
+          }
+        ],
+        "provenance": "Specified, directed and tested by the principal investigator; code, tests and guides written by LLM agents (Claude and Codex, with Gemini for visual review); version 0.1.0, December 19, 2026",
+        "review": "Automated tests and comparison with a public data set; minimal human review of the code",
+        "status": "experimental",
+        "updated": "2026-12-19"
+      },
+      {
         "id": "dnk-trafficking",
         "title": "Decidual NK cells: traffic, function and renewal",
         "kind": "Paper explainer",

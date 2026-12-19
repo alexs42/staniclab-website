@@ -8,6 +8,8 @@
     // Keep project paths relative so the page also works under a site subpath.
     return html(safe !== '#' && String(value).startsWith('playground/') ? value : safe);
   };
+  // Addresses outside the site open in a new tab and cannot reach back to this page.
+  const external = value => /^https?:\/\//i.test(String(value)) ? ' target="_blank" rel="noopener"' : '';
   const playground = LAB_DATA.playground;
 
   document.getElementById('playground-intro').innerHTML = html(playground.intro);
@@ -25,8 +27,8 @@
       </dl>
       <p class="playground-updated">Updated <time datetime="${html(item.updated)}">${html(item.updated)}</time></p>
       <div class="playground-actions">
-        <a class="btn btn-primary" href="${href(item.href)}">Open</a>
-        ${(item.links || []).map(link => `<a class="btn btn-ghost" href="${href(link.href)}">${html(link.label)}</a>`).join('')}
+        <a class="btn btn-primary" href="${href(item.href)}"${external(item.href)}>Open</a>
+        ${(item.links || []).map(link => `<a class="btn btn-ghost" href="${href(link.href)}"${external(link.href)}>${html(link.label)}</a>`).join('')}
       </div>
       ${item.paper ? `<p class="playground-paper">Companion paper: ${html(item.paper.citation)}.
         <a href="${href('https://pubmed.ncbi.nlm.nih.gov/' + encodeURIComponent(item.paper.pmid) + '/')}" target="_blank" rel="noopener">PubMed</a>
